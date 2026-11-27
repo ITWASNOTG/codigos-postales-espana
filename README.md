@@ -98,4 +98,4 @@ Este conjunto de datos no es oficial y no lo respaldan ni el INE, ni el IGN, ni 
 
 ---
 
-Hecho por **Gonzalo Muñoz**.
+Hecho por [**Gonzalo Muñoz Fernández**](https://itwasgonz.com) · [X: @itwasgonz](https://x.com/itwasgonz)
