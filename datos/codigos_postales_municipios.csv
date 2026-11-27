@@ -320,7 +320,7 @@ cp,cod_ine,municipio,cod_provincia,provincia,tramos,pct_tramos,principal
 03015,03014,Alacant/Alicante,03,Alacant/Alicante,241,100.0,1
 03016,03014,Alacant/Alicante,03,Alacant/Alicante,157,100.0,1
 03100,03083,Xixona/Jijona,03,Alacant/Alicante,175,100.0,1
-03108,03132,la Torre de les Maçanes/Torremanzanas,03,Alacant/Alicante,84,100.0,1
+03108,03132,La Torre de les Maçanes/Torremanzanas,03,Alacant/Alicante,84,100.0,1
 03109,03129,Tibi,03,Alacant/Alicante,84,100.0,1
 03110,03090,Mutxamel,03,Alacant/Alicante,691,100.0,1
 03111,03046,Busot,03,Alacant/Alicante,208,100.0,1
@@ -413,7 +413,7 @@ cp,cod_ine,municipio,cod_provincia,provincia,tramos,pct_tramos,principal
 03440,03079,Ibi,03,Alacant/Alicante,593,100.0,1
 03450,03021,Banyeres de Mariola,03,Alacant/Alicante,296,100.0,1
 03460,03023,Beneixama,03,Alacant/Alicante,97,100.0,1
-03469,03051,el Camp de Mirra/Campo de Mirra,03,Alacant/Alicante,58,92.1,1
+03469,03051,El Camp de Mirra/Campo de Mirra,03,Alacant/Alicante,58,92.1,1
 03469,03023,Beneixama,03,Alacant/Alicante,5,7.9,0
 03501,03031,Benidorm,03,Alacant/Alicante,285,100.0,1
 03502,03031,Benidorm,03,Alacant/Alicante,284,100.0,1
@@ -421,25 +421,25 @@ cp,cod_ine,municipio,cod_provincia,provincia,tramos,pct_tramos,principal
 03509,03069,Finestrat,03,Alacant/Alicante,317,100.0,1
 03510,03048,Callosa d'en Sarrià,03,Alacant/Alicante,291,100.0,1
 03516,03037,Benimantell,03,Alacant/Alicante,80,100.0,1
-03517,03075,el Castell de Guadalest,03,Alacant/Alicante,74,34.1,1
+03517,03075,El Castell de Guadalest,03,Alacant/Alicante,74,34.1,1
 03517,03057,Confrides,03,Alacant/Alicante,51,23.5,0
 03517,03033,Benifato,03,Alacant/Alicante,48,22.1,0
 03517,03027,Beniardà,03,Alacant/Alicante,44,20.3,0
 03518,03127,Tàrbena,03,Alacant/Alicante,99,57.6,1
 03518,03045,Bolulla,03,Alacant/Alicante,73,42.4,0
 03520,03107,Polop,03,Alacant/Alicante,282,100.0,1
-03530,03094,la Nucia,03,Alacant/Alicante,664,100.0,1
+03530,03094,La Nucia,03,Alacant/Alicante,664,100.0,1
 03540,03014,Alacant/Alicante,03,Alacant/Alicante,279,100.0,1
 03550,03119,Sant Joan d'Alacant,03,Alacant/Alicante,486,100.0,1
 03559,03014,Alacant/Alicante,03,Alacant/Alicante,63,100.0,1
-03560,03050,el Campello,03,Alacant/Alicante,920,100.0,1
+03560,03050,El Campello,03,Alacant/Alicante,920,100.0,1
 03569,03004,Aigües,03,Alacant/Alicante,94,100.0,1
-03570,03139,la Vila Joiosa/Villajoyosa,03,Alacant/Alicante,513,100.0,1
+03570,03139,La Vila Joiosa/Villajoyosa,03,Alacant/Alicante,513,100.0,1
 03578,03112,Relleu,03,Alacant/Alicante,145,100.0,1
 03579,03124,Sella,03,Alacant/Alicante,90,51.7,1
 03579,03098,Orxeta,03,Alacant/Alicante,84,48.3,0
-03580,03011,l'Alfàs del Pi,03,Alacant/Alicante,583,100.0,1
-03581,03011,l'Alfàs del Pi,03,Alacant/Alicante,252,100.0,1
+03580,03011,L'Alfàs del Pi,03,Alacant/Alicante,583,100.0,1
+03581,03011,L'Alfàs del Pi,03,Alacant/Alicante,252,100.0,1
 03590,03018,Altea,03,Alacant/Alicante,496,100.0,1
 03599,03018,Altea,03,Alacant/Alicante,264,100.0,1
 03600,03066,Elda,03,Alacant/Alicante,1152,100.0,1
@@ -449,18 +449,18 @@ cp,cod_ine,municipio,cod_provincia,provincia,tramos,pct_tramos,principal
 03639,03140,Villena,03,Alacant/Alicante,7,100.0,1
 03640,03089,Monòver/Monóvar,03,Alacant/Alicante,618,100.0,1
 03649,03089,Monòver/Monóvar,03,Alacant/Alicante,55,100.0,1
-03650,03105,el Pinós/Pinoso,03,Alacant/Alicante,404,100.0,1
-03657,03105,el Pinós/Pinoso,03,Alacant/Alicante,22,51.2,1
+03650,03105,El Pinós/Pinoso,03,Alacant/Alicante,404,100.0,1
+03657,03105,El Pinós/Pinoso,03,Alacant/Alicante,22,51.2,1
 03657,30043,Yecla,30,Murcia,21,48.8,0
-03658,03105,el Pinós/Pinoso,03,Alacant/Alicante,64,100.0,1
-03659,03105,el Pinós/Pinoso,03,Alacant/Alicante,16,100.0,1
+03658,03105,El Pinós/Pinoso,03,Alacant/Alicante,64,100.0,1
+03659,03105,El Pinós/Pinoso,03,Alacant/Alicante,16,100.0,1
 03660,03093,Novelda,03,Alacant/Alicante,769,100.0,1
 03668,03013,Algueña,03,Alacant/Alicante,138,100.0,1
-03669,03114,la Romana,03,Alacant/Alicante,113,100.0,1
+03669,03114,La Romana,03,Alacant/Alicante,113,100.0,1
 03670,03088,Monforte del Cid,03,Alacant/Alicante,182,100.0,1
 03679,03088,Monforte del Cid,03,Alacant/Alicante,111,100.0,1
 03680,03019,Aspe,03,Alacant/Alicante,797,100.0,1
-03688,03077,el Fondó de les Neus/Hondón de las Nieves,03,Alacant/Alicante,225,100.0,1
+03688,03077,El Fondó de les Neus/Hondón de las Nieves,03,Alacant/Alicante,225,100.0,1
 03689,03078,Hondón de los Frailes,03,Alacant/Alicante,75,84.3,1
 03689,03099,Orihuela,03,Alacant/Alicante,14,15.7,0
 03690,03122,Sant Vicent del Raspeig/San Vicente del Raspeig,03,Alacant/Alicante,1038,100.0,1
@@ -473,7 +473,7 @@ cp,cod_ine,municipio,cod_provincia,provincia,tramos,pct_tramos,principal
 03723,03006,Alcalalí,03,Alacant/Alicante,37,100.0,1
 03724,03128,Teulada,03,Alacant/Alicante,897,100.0,1
 03725,03128,Teulada,03,Alacant/Alicante,211,100.0,1
-03726,03042,el Poble Nou de Benitatxell/Benitachell,03,Alacant/Alicante,282,100.0,1
+03726,03042,El Poble Nou de Benitatxell/Benitachell,03,Alacant/Alicante,282,100.0,1
 03727,03081,Xaló,03,Alacant/Alicante,189,100.0,1
 03728,03006,Alcalalí,03,Alacant/Alicante,135,100.0,1
 03729,03085,Llíber,03,Alacant/Alicante,86,64.7,1
@@ -489,21 +489,21 @@ cp,cod_ine,municipio,cod_provincia,provincia,tramos,pct_tramos,principal
 03760,03095,Ondara,03,Alacant/Alicante,269,100.0,1
 03769,03117,Sanet y Negrals,03,Alacant/Alicante,61,40.7,1
 03769,03040,Benimeli,03,Alacant/Alicante,45,30.0,0
-03769,03110,el Ràfol d'Almúnia,03,Alacant/Alicante,44,29.3,0
-03770,03138,el Verger,03,Alacant/Alicante,245,100.0,1
+03769,03110,El Ràfol d'Almúnia,03,Alacant/Alicante,44,29.3,0
+03770,03138,El Verger,03,Alacant/Alicante,245,100.0,1
 03778,03026,Beniarbeig,03,Alacant/Alicante,144,100.0,1
-03779,03901,els Poblets,03,Alacant/Alicante,447,83.7,1
+03779,03901,Els Poblets,03,Alacant/Alicante,447,83.7,1
 03779,03063,Dénia,03,Alacant/Alicante,87,16.3,0
 03780,03102,Pego,03,Alacant/Alicante,431,91.3,1
 03780,03063,Dénia,03,Alacant/Alicante,24,5.1,0
-03780,03110,el Ràfol d'Almúnia,03,Alacant/Alicante,17,3.6,0
-03786,03001,l'Atzúbia,03,Alacant/Alicante,42,100.0,1
-03787,03136,la Vall de Gallinera,03,Alacant/Alicante,37,100.0,1
-03788,03134,la Vall d'Alcalà,03,Alacant/Alicante,39,54.9,1
-03788,03136,la Vall de Gallinera,03,Alacant/Alicante,32,45.1,0
-03789,03135,la Vall d'Ebo,03,Alacant/Alicante,39,100.0,1
+03780,03110,El Ràfol d'Almúnia,03,Alacant/Alicante,17,3.6,0
+03786,03001,L'Atzúbia,03,Alacant/Alicante,42,100.0,1
+03787,03136,La Vall de Gallinera,03,Alacant/Alicante,37,100.0,1
+03788,03134,La Vall d'Alcalà,03,Alacant/Alicante,39,54.9,1
+03788,03136,La Vall de Gallinera,03,Alacant/Alicante,32,45.1,0
+03789,03135,La Vall d'Ebo,03,Alacant/Alicante,39,100.0,1
 03790,03097,Orba,03,Alacant/Alicante,100,100.0,1
-03791,03137,la Vall de Laguar,03,Alacant/Alicante,89,65.4,1
+03791,03137,La Vall de Laguar,03,Alacant/Alicante,89,65.4,1
 03791,03097,Orba,03,Alacant/Alicante,47,34.6,0
 03792,03100,Parcent,03,Alacant/Alicante,95,46.3,1
 03792,03091,Murla,03,Alacant/Alicante,60,29.3,0
@@ -537,7 +537,7 @@ cp,cod_ine,municipio,cod_provincia,provincia,tramos,pct_tramos,principal
 03827,03016,Almudaina,03,Alacant/Alicante,25,24.5,0
 03827,03036,Benillup,03,Alacant/Alicante,14,13.7,0
 03828,03106,Planes,03,Alacant/Alicante,117,100.0,1
-03829,03017,l'Alqueria d'Asnar,03,Alacant/Alicante,35,100.0,1
+03829,03017,L'Alqueria d'Asnar,03,Alacant/Alicante,35,100.0,1
 03830,03092,Muro de Alcoy,03,Alacant/Alicante,382,100.0,1
 03837,03003,Agres,03,Alacant/Alicante,85,100.0,1
 03838,03010,Alfafara,03,Alacant/Alicante,63,100.0,1
@@ -545,7 +545,7 @@ cp,cod_ine,municipio,cod_provincia,provincia,tramos,pct_tramos,principal
 03840,03072,Gaianes,03,Alacant/Alicante,72,100.0,1
 03841,03007,Alcosser,03,Alacant/Alicante,34,100.0,1
 03850,03028,Beniarrés,03,Alacant/Alicante,94,100.0,1
-03860,03084,l'Orxa/Lorcha,03,Alacant/Alicante,65,100.0,1
+03860,03084,L'Orxa/Lorcha,03,Alacant/Alicante,65,100.0,1
 03870,03056,Cocentaina,03,Alacant/Alicante,2,100.0,1
 04001,04013,Almería,04,Almería,137,100.0,1
 04002,04013,Almería,04,Almería,534,100.0,1
@@ -2760,12 +2760,12 @@ cp,cod_ine,municipio,cod_provincia,provincia,tramos,pct_tramos,principal
 12005,12040,Castelló de la Plana/Castellón de la Plana,12,Castelló/Castellón,346,100.0,1
 12006,12040,Castelló de la Plana/Castellón de la Plana,12,Castelló/Castellón,835,100.0,1
 12100,12040,Castelló de la Plana/Castellón de la Plana,12,Castelló/Castellón,463,100.0,1
-12110,12005,l'Alcora,12,Castelló/Castellón,430,100.0,1
-12118,12122,les Useres/Useras,12,Castelló/Castellón,88,100.0,1
+12110,12005,L'Alcora,12,Castelló/Castellón,430,100.0,1
+12118,12122,Les Useres/Useras,12,Castelló/Castellón,88,100.0,1
 12119,12049,Costur,12,Castelló/Castellón,49,76.6,1
-12119,12005,l'Alcora,12,Castelló/Castellón,15,23.4,0
+12119,12005,L'Alcora,12,Castelló/Castellón,15,23.4,0
 12120,12072,Llucena/Lucena del Cid,12,Castelló/Castellón,164,100.0,1
-12121,12005,l'Alcora,12,Castelló/Castellón,23,100.0,1
+12121,12005,L'Alcora,12,Castelló/Castellón,23,100.0,1
 12122,12060,Figueroles,12,Castelló/Castellón,68,100.0,1
 12123,12073,Ludiente,12,Castelló/Castellón,70,53.4,1
 12123,12041,Castillo de Villamalefa,12,Castelló/Castellón,61,46.6,0
@@ -2774,7 +2774,7 @@ cp,cod_ine,municipio,cod_provincia,provincia,tramos,pct_tramos,principal
 12126,12048,Cortes de Arenoso,12,Castelló/Castellón,32,100.0,1
 12127,12048,Cortes de Arenoso,12,Castelló/Castellón,59,100.0,1
 12130,12902,Sant Joan de Moró,12,Castelló/Castellón,234,100.0,1
-12131,12122,les Useres/Useras,12,Castelló/Castellón,55,100.0,1
+12131,12122,Les Useres/Useras,12,Castelló/Castellón,55,100.0,1
 12132,12001,Atzeneta del Maestrat,12,Castelló/Castellón,167,100.0,1
 12133,12001,Atzeneta del Maestrat,12,Castelló/Castellón,53,100.0,1
 12134,12025,Benafigos,12,Castelló/Castellón,70,52.2,1
@@ -2784,7 +2784,7 @@ cp,cod_ine,municipio,cod_provincia,provincia,tramos,pct_tramos,principal
 12150,12129,Vilafranca/Villafranca del Cid,12,Castelló/Castellón,172,100.0,1
 12159,12038,Castellfort,12,Castelló/Castellón,45,100.0,1
 12160,12026,Benassal,12,Castelló/Castellón,164,100.0,1
-12161,12119,la Torre d'en Besora,12,Castelló/Castellón,40,100.0,1
+12161,12119,La Torre d'en Besora,12,Castelló/Castellón,40,100.0,1
 12162,12134,Vilar de Canes,12,Castelló/Castellón,24,100.0,1
 12163,12051,Culla,12,Castelló/Castellón,218,100.0,1
 12164,12105,Sierra Engarcerán,12,Castelló/Castellón,68,100.0,1
@@ -2796,13 +2796,13 @@ cp,cod_ine,municipio,cod_provincia,provincia,tramos,pct_tramos,principal
 12181,12029,Benlloc,12,Castelló/Castellón,108,100.0,1
 12182,12105,Sierra Engarcerán,12,Castelló/Castellón,108,100.0,1
 12183,12132,Vilanova d'Alcolea,12,Castelló/Castellón,52,100.0,1
-12184,12103,la Serratella,12,Castelló/Castellón,38,62.3,1
-12184,12120,la Torre d'en Doménec,12,Castelló/Castellón,23,37.7,0
-12185,12050,les Coves de Vinromà,12,Castelló/Castellón,159,100.0,1
-12186,12098,la Salzadella,12,Castelló/Castellón,64,61.5,1
-12186,12050,les Coves de Vinromà,12,Castelló/Castellón,40,38.5,0
+12184,12103,La Serratella,12,Castelló/Castellón,38,62.3,1
+12184,12120,La Torre d'en Doménec,12,Castelló/Castellón,23,37.7,0
+12185,12050,Les Coves de Vinromà,12,Castelló/Castellón,159,100.0,1
+12186,12098,La Salzadella,12,Castelló/Castellón,64,61.5,1
+12186,12050,Les Coves de Vinromà,12,Castelló/Castellón,40,38.5,0
 12190,12031,Borriol,12,Castelló/Castellón,411,100.0,1
-12191,12094,la Pobla Tornesa,12,Castelló/Castellón,110,100.0,1
+12191,12094,La Pobla Tornesa,12,Castelló/Castellón,110,100.0,1
 12192,12128,Vilafamés,12,Castelló/Castellón,187,100.0,1
 12193,12124,Vall d'Alba,12,Castelló/Castellón,46,100.0,1
 12194,12124,Vall d'Alba,12,Castelló/Castellón,330,100.0,1
@@ -2834,7 +2834,7 @@ cp,cod_ine,municipio,cod_provincia,provincia,tramos,pct_tramos,principal
 12311,12137,Villores,12,Castelló/Castellón,12,15.8,0
 12312,12083,Olocau del Rey,12,Castelló/Castellón,46,38.7,1
 12312,12112,Todolella,12,Castelló/Castellón,44,37.0,0
-12312,12075,la Mata de Morella,12,Castelló/Castellón,29,24.4,0
+12312,12075,La Mata de Morella,12,Castelló/Castellón,29,24.4,0
 12313,12080,Morella,12,Castelló/Castellón,1,100.0,1
 12314,12080,Morella,12,Castelló/Castellón,16,100.0,1
 12315,12127,Vallibona,12,Castelló/Castellón,49,100.0,1
@@ -2846,7 +2846,7 @@ cp,cod_ine,municipio,cod_provincia,provincia,tramos,pct_tramos,principal
 12319,12080,Morella,12,Castelló/Castellón,5,29.4,0
 12320,12099,Sant Jordi/San Jorge,12,Castelló/Castellón,129,100.0,1
 12330,12121,Traiguera,12,Castelló/Castellón,123,100.0,1
-12340,12070,la Jana,12,Castelló/Castellón,41,100.0,1
+12340,12070,La Jana,12,Castelló/Castellón,41,100.0,1
 12350,12036,Canet lo Roig,12,Castelló/Castellón,85,100.0,1
 12360,12052,Xert,12,Castelló/Castellón,80,100.0,1
 12370,12052,Xert,12,Castelló/Castellón,2,100.0,1
@@ -2892,12 +2892,12 @@ cp,cod_ine,municipio,cod_provincia,provincia,tramos,pct_tramos,principal
 12512,12096,Rossell,12,Castelló/Castellón,4,100.0,1
 12513,12042,Catí,12,Castelló/Castellón,76,100.0,1
 12520,12082,Nules,12,Castelló/Castellón,332,100.0,1
-12526,12136,la Vilavella,12,Castelló/Castellón,123,100.0,1
+12526,12136,La Vilavella,12,Castelló/Castellón,123,100.0,1
 12527,12016,Artana,12,Castelló/Castellón,177,100.0,1
 12528,12057,Eslida,12,Castelló/Castellón,99,100.0,1
 12529,12082,Nules,12,Castelló/Castellón,129,100.0,1
 12530,12032,Borriana/Burriana,12,Castelló/Castellón,1075,100.0,1
-12539,12901,les Alqueries/Alquerías del Niño Perdido,12,Castelló/Castellón,228,100.0,1
+12539,12901,Les Alqueries/Alquerías del Niño Perdido,12,Castelló/Castellón,228,100.0,1
 12540,12135,Vila-real,12,Castelló/Castellón,951,100.0,1
 12549,12021,Betxí,12,Castelló/Castellón,268,100.0,1
 12550,12009,Almassora,12,Castelló/Castellón,637,100.0,1
@@ -2909,7 +2909,7 @@ cp,cod_ine,municipio,cod_provincia,provincia,tramos,pct_tramos,principal
 12589,12034,Càlig,12,Castelló/Castellón,173,100.0,1
 12590,12011,Almenara,12,Castelló/Castellón,184,100.0,1
 12591,12011,Almenara,12,Castelló/Castellón,78,50.3,1
-12591,12074,la Llosa,12,Castelló/Castellón,77,49.7,0
+12591,12074,La Llosa,12,Castelló/Castellón,77,49.7,0
 12592,12053,Chilches/Xilxes,12,Castelló/Castellón,194,100.0,1
 12593,12077,Moncofa,12,Castelló/Castellón,321,100.0,1
 12594,12085,Orpesa/Oropesa del Mar,12,Castelló/Castellón,379,100.0,1
@@ -2917,9 +2917,9 @@ cp,cod_ine,municipio,cod_provincia,provincia,tramos,pct_tramos,principal
 12596,12117,Torreblanca,12,Castelló/Castellón,257,100.0,1
 12597,12102,Santa Magdalena de Pulpis,12,Castelló/Castellón,75,100.0,1
 12598,12089,Peníscola/Peñíscola,12,Castelló/Castellón,414,100.0,1
-12599,12093,la Pobla de Benifassà,12,Castelló/Castellón,85,89.5,1
+12599,12093,La Pobla de Benifassà,12,Castelló/Castellón,85,89.5,1
 12599,12096,Rossell,12,Castelló/Castellón,10,10.5,0
-12600,12126,la Vall d'Uixó,12,Castelló/Castellón,931,100.0,1
+12600,12126,La Vall d'Uixó,12,Castelló/Castellón,931,100.0,1
 12609,12007,Alfondeguilla,12,Castelló/Castellón,43,100.0,1
 13001,13034,Ciudad Real,13,Ciudad Real,105,100.0,1
 13002,13034,Ciudad Real,13,Ciudad Real,208,100.0,1
@@ -12340,9 +12340,9 @@ cp,cod_ine,municipio,cod_provincia,provincia,tramos,pct_tramos,principal
 46135,46117,Emperador,46,València/Valencia,14,11.3,0
 46135,46250,València,46,València/Valencia,11,8.9,0
 46136,46177,Museros,46,València/Valencia,175,100.0,1
-46137,46199,la Pobla de Farnals,46,València/Valencia,75,100.0,1
+46137,46199,La Pobla de Farnals,46,València/Valencia,75,100.0,1
 46138,46207,Rafelbunyol,46,València/Valencia,224,100.0,1
-46139,46199,la Pobla de Farnals,46,València/Valencia,104,100.0,1
+46139,46199,La Pobla de Farnals,46,València/Valencia,104,100.0,1
 46140,46001,Ademuz,46,València/Valencia,60,67.4,1
 46140,46201,Puebla de San Miguel,46,València/Valencia,29,32.6,0
 46141,46092,Castielfabib,46,València/Valencia,48,100.0,1
@@ -12382,9 +12382,9 @@ cp,cod_ine,municipio,cod_provincia,provincia,tramos,pct_tramos,principal
 46180,46051,Benaguasil,46,València/Valencia,438,100.0,1
 46181,46067,Benissanó,46,València/Valencia,96,100.0,1
 46182,46190,Paterna,46,València/Valencia,641,100.0,1
-46183,46116,l'Eliana,46,València/Valencia,896,100.0,1
+46183,46116,L'Eliana,46,València/Valencia,896,100.0,1
 46184,46903,San Antonio de Benagéber,46,València/Valencia,344,100.0,1
-46185,46202,la Pobla de Vallbona,46,València/Valencia,1275,100.0,1
+46185,46202,La Pobla de Vallbona,46,València/Valencia,1275,100.0,1
 46190,46214,Riba-roja de Túria,46,València/Valencia,888,100.0,1
 46191,46256,Vilamarxant,46,València/Valencia,337,100.0,1
 46192,46172,Montserrat,46,València/Valencia,614,100.0,1
@@ -12402,7 +12402,7 @@ cp,cod_ine,municipio,cod_provincia,provincia,tramos,pct_tramos,principal
 46229,46194,Picassent,46,València/Valencia,37,100.0,1
 46230,46031,Alginet,46,València/Valencia,367,100.0,1
 46240,46085,Carlet,46,València/Valencia,408,100.0,1
-46250,46019,l'Alcúdia,46,València/Valencia,390,100.0,1
+46250,46019,L'Alcúdia,46,València/Valencia,390,100.0,1
 46260,46011,Alberic,46,València/Valencia,303,100.0,1
 46266,46040,Antella,46,València/Valencia,81,100.0,1
 46267,46130,Gavarda,46,València/Valencia,96,100.0,1
@@ -12479,7 +12479,7 @@ cp,cod_ine,municipio,cod_provincia,provincia,tramos,pct_tramos,principal
 46529,46082,Canet d'En Berenguer,46,València/Valencia,180,100.0,1
 46530,46205,Puçol,46,València/Valencia,466,90.5,1
 46530,46220,Sagunt/Sagunto,46,València/Valencia,49,9.5,0
-46540,46204,el Puig de Santa Maria,46,València/Valencia,367,100.0,1
+46540,46204,El Puig de Santa Maria,46,València/Valencia,367,100.0,1
 46550,46014,Albuixech,46,València/Valencia,108,100.0,1
 46560,46163,Massalfassar,46,València/Valencia,72,100.0,1
 46590,46120,Estivella,46,València/Valencia,195,100.0,1
@@ -12500,7 +12500,7 @@ cp,cod_ine,municipio,cod_provincia,provincia,tramos,pct_tramos,principal
 46623,46144,Jarafuel,46,València/Valencia,123,100.0,1
 46624,46142,Jalance,46,València/Valencia,102,100.0,1
 46625,46097,Cofrentes,46,València/Valencia,85,100.0,1
-46630,46128,la Font de la Figuera,46,València/Valencia,132,100.0,1
+46630,46128,La Font de la Figuera,46,València/Valencia,132,100.0,1
 46635,46124,Fontanars dels Alforins,46,València/Valencia,123,100.0,1
 46640,46170,Moixent/Mogente,46,València/Valencia,260,100.0,1
 46650,46081,Canals,46,València/Valencia,387,100.0,1
@@ -12511,14 +12511,14 @@ cp,cod_ine,municipio,cod_provincia,provincia,tramos,pct_tramos,principal
 46668,46151,Llocnou d'En Fenollet,46,València/Valencia,76,82.6,1
 46668,46209,Rafelguaraf,46,València/Valencia,16,17.4,0
 46669,46227,Senyera,46,València/Valencia,63,43.4,1
-46669,46119,l'Énova,46,València/Valencia,41,28.3,0
+46669,46119,L'Énova,46,València/Valencia,41,28.3,0
 46669,46222,Sant Joanet,46,València/Valencia,41,28.3,0
-46670,46203,la Pobla Llarga,46,València/Valencia,139,100.0,1
+46670,46203,La Pobla Llarga,46,València/Valencia,139,100.0,1
 46680,46029,Algemesí,46,València/Valencia,587,100.0,1
 46687,46008,Albalat de la Ribera,46,València/Valencia,120,100.0,1
 46688,46197,Polinyà de Xúquer,46,València/Valencia,111,100.0,1
 46689,46904,Benicull de Xúquer,46,València/Valencia,84,100.0,1
-46690,46020,l'Alcúdia de Crespins,46,València/Valencia,185,100.0,1
+46690,46020,L'Alcúdia de Crespins,46,València/Valencia,185,100.0,1
 46691,46251,Vallada,46,València/Valencia,138,100.0,1
 46692,46174,Montesa,46,València/Valencia,83,100.0,1
 46701,46131,Gandia,46,València/Valencia,412,100.0,1
@@ -12530,9 +12530,9 @@ cp,cod_ine,municipio,cod_provincia,provincia,tramos,pct_tramos,principal
 46712,46195,Piles,46,València/Valencia,125,100.0,1
 46713,46048,Bellreguard,46,València/Valencia,219,100.0,1
 46714,46188,Palmera,46,València/Valencia,48,100.0,1
-46715,46037,l'Alqueria de la Comtessa,46,València/Valencia,41,100.0,1
+46715,46037,L'Alqueria de la Comtessa,46,València/Valencia,41,100.0,1
 46716,46208,Rafelcofer,46,València/Valencia,52,100.0,1
-46717,46127,la Font d'en Carròs,46,València/Valencia,162,100.0,1
+46717,46127,La Font d'en Carròs,46,València/Valencia,162,100.0,1
 46720,46255,Vilallonga/Villalonga,46,València/Valencia,235,100.0,1
 46721,46198,Potries,46,València/Valencia,64,100.0,1
 46722,46055,Beniarjó,46,València/Valencia,106,80.3,1
@@ -12544,7 +12544,7 @@ cp,cod_ine,municipio,cod_provincia,provincia,tramos,pct_tramos,principal
 46726,46033,Almiserà,46,València/Valencia,37,38.9,1
 46726,46153,Llocnou de Sant Jeroni,46,València/Valencia,33,34.7,0
 46726,46091,Castellonet de la Conquesta,46,València/Valencia,25,26.3,0
-46727,46211,el Real de Gandia,46,València/Valencia,116,100.0,1
+46727,46211,El Real de Gandia,46,València/Valencia,116,100.0,1
 46728,46131,Gandia,46,València/Valencia,157,100.0,1
 46729,46002,Ador,46,València/Valencia,127,100.0,1
 46730,46131,Gandia,46,València/Valencia,483,100.0,1
@@ -12566,11 +12566,11 @@ cp,cod_ine,municipio,cod_provincia,provincia,tramos,pct_tramos,principal
 46813,46096,Cerdà,46,València/Valencia,28,100.0,1
 46814,46154,Llanera de Ranes,46,València/Valencia,67,76.1,1
 46814,46243,Torrella,46,València/Valencia,21,23.9,0
-46815,46157,la Llosa de Ranes,46,València/Valencia,121,100.0,1
+46815,46157,La Llosa de Ranes,46,València/Valencia,121,100.0,1
 46816,46217,Rotglà i Corberà,46,València/Valencia,86,96.6,1
 46816,46154,Llanera de Ranes,46,València/Valencia,3,3.4,0
 46817,46121,Estubeny,46,València/Valencia,16,100.0,1
-46818,46137,la Granja de la Costera,46,València/Valencia,35,53.8,1
+46818,46137,La Granja de la Costera,46,València/Valencia,35,53.8,1
 46818,46253,Vallés,46,València/Valencia,30,46.2,0
 46819,46180,Novetlè,46,València/Valencia,48,100.0,1
 46820,46039,Anna,46,València/Valencia,162,100.0,1
@@ -12588,7 +12588,7 @@ cp,cod_ine,municipio,cod_provincia,provincia,tramos,pct_tramos,principal
 46839,46138,Guadasséquies,46,València/Valencia,32,33.0,0
 46839,46069,Benissuera,46,València/Valencia,26,26.8,0
 46839,46226,Sempere,46,València/Valencia,5,5.2,0
-46840,46200,la Pobla del Duc,46,València/Valencia,156,100.0,1
+46840,46200,La Pobla del Duc,46,València/Valencia,156,100.0,1
 46841,46090,Castelló de Rugat,46,València/Valencia,99,100.0,1
 46842,46175,Montitxelvo/Montichelvo,46,València/Valencia,49,35.8,1
 46842,46219,Rugat,46,València/Valencia,32,23.4,0
@@ -12598,7 +12598,7 @@ cp,cod_ine,municipio,cod_provincia,provincia,tramos,pct_tramos,principal
 46843,46221,Salem,46,València/Valencia,38,45.2,0
 46844,46185,Otos,46,València/Valencia,23,53.5,1
 46844,46056,Beniatjar,46,València/Valencia,20,46.5,0
-46850,46183,l'Olleria,46,València/Valencia,287,100.0,1
+46850,46183,L'Olleria,46,València/Valencia,287,100.0,1
 46860,46006,Albaida,46,València/Valencia,262,100.0,1
 46868,46047,Bèlgida,46,València/Valencia,60,100.0,1
 46869,46003,Atzeneta d'Albaida,46,València/Valencia,67,50.4,1
@@ -12607,11 +12607,11 @@ cp,cod_ine,municipio,cod_provincia,provincia,tramos,pct_tramos,principal
 46870,46184,Ontinyent,46,València/Valencia,463,100.0,1
 46880,46072,Bocairent,46,València/Valencia,186,100.0,1
 46890,46004,Agullent,46,València/Valencia,169,100.0,1
-46891,46189,el Palomar,46,València/Valencia,60,78.9,1
+46891,46189,El Palomar,46,València/Valencia,60,78.9,1
 46891,46075,Bufali,46,València/Valencia,16,21.1,0
 46892,46173,Montaverner,46,València/Valencia,85,100.0,1
 46893,46027,Alfarrasí,46,València/Valencia,74,100.0,1
-46894,46132,el Genovés,46,València/Valencia,115,100.0,1
+46894,46132,El Genovés,46,València/Valencia,115,100.0,1
 46900,46244,Torrent,46,València/Valencia,1158,100.0,1
 46901,46244,Torrent,46,València/Valencia,492,100.0,1
 46909,46244,Torrent,46,València/Valencia,8,100.0,1

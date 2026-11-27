@@ -115,7 +115,8 @@ function nombreNatural(nombre) {
   return nombre.split('/').map(parte => {
     const m = parte.trim().match(/^(.*),\s*(La|Las|El|Los|Lo|A|O|As|Os|L'|Les|Els|Es|Sa|Ses|Na|Era|Eth|Er)$/i)
     if (!m) return parte.trim()
-    return m[2].endsWith("'") ? `${m[2]}${m[1]}` : `${m[2]} ${m[1]}`
+    const art = m[2].charAt(0).toUpperCase() + m[2].slice(1)
+    return art.endsWith("'") ? `${art}${m[1]}` : `${art} ${m[1]}`
   }).join('/')
 }
 
