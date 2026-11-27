@@ -1,0 +1,11 @@
+{
+  "name": "codigos-postales-espana",
+  "version": "1.0.0",
+  "description": "Todos los códigos postales de España con su municipio (código INE) y coordenadas, solo con fuentes públicas.",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=22.5" },
+  "scripts": { "generar": "node generar.mjs" },
+  "dependencies": { "fflate": "0.8.3" },
+  "license": "MIT"
+}
