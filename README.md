@@ -1,101 +1,106 @@
 # Códigos postales de España
 
-Todos los códigos postales de España con el municipio al que pertenecen (código INE) y unas coordenadas, sacados **solo de fuentes públicas** y regenerables con un comando.
+Todos los códigos postales de España, cada uno con su municipio (código INE) y unas coordenadas. Sale todo de datos públicos y se regenera con un comando.
 
-| | |
+10.790 códigos postales, los 8.132 municipios, 1.864 CP repartidos entre más de un municipio y 10.711 con coordenadas. El callejero que uso es el del INE a 31-12-2025.
+
+> *English:* every Spanish postal code with its municipality (INE code) and a centroid, built only from open data (INE's electoral census street map plus an open CC BY 4.0 estimate of postal code areas). CSVs in `datos/`, rebuild with `node generar.mjs`.
+
+## Por qué lo he hecho
+
+Necesitaba saber a qué municipio pertenece cada código postal de España y me encontré con que no hay ningún conjunto de datos abierto que lo diga. Correos tiene los polígonos, pero los vende; se podían bajar de CartoCiudad hasta 2017 y luego se cerró. El INE no publica códigos postales. Lo que circula por ahí son listas de GeoNames o tablas sacadas a mano que fallan en cuanto sales de las capitales. Yo mismo estaba usando un modelo de IA para asignar zonas y me colaba códigos postales que existían, sí, pero eran de otro pueblo.
+
+Mirando el MCP que acaba de sacar el INE (que no tiene códigos postales, por cierto) me puse a revisar qué más publica, y ahí estaba el callejero del censo electoral. Trae el código postal de cada tramo de calle de España, 1,5 millones de tramos. Si los cuentas, sabes qué códigos postales existen, de qué municipio es cada uno y, cuando uno está repartido entre varios pueblos, cuánto le toca a cada uno.
+
+Lo he montado para mí, pero me pareció que más gente podría construir cosas encima, así que aquí está.
+
+## Los ficheros
+
+Están en `datos/`.
+
+`codigos_postales.csv` tiene una fila por código postal:
+
+| columna | qué es |
 |---|---|
-| Códigos postales | **10.790** |
-| Municipios | **8.132** (todos) |
-| CP que comparten varios municipios | 1.864 |
-| CP con coordenadas | 10.711 |
-| Referencia | callejero del INE a 31-12-2025 |
-
-> *English:* every Spanish postal code mapped to its municipality (INE code) and a centroid, built only from open official data (INE electoral-census street map + an open CC BY 4.0 estimate of postal-code areas). CSV in `datos/`, reproducible with `node generar.mjs`.
-
-## Por qué existe
-
-En España no hay una tabla oficial y gratuita de códigos postales. Los polígonos son de Correos: se podían descargar desde CartoCiudad hasta 2017, y hoy se venden. El INE no publica códigos postales como tal. Por eso cada cual acaba con listas de GeoNames, *scrapings* o tablas que se inventa un modelo de IA, y en cuanto se sale de las capitales fallan.
-
-Pero el INE sí publica, gratis y dos veces al año, el **Callejero del Censo Electoral**, que trae **el código postal de cada tramo de calle de España**: 1,5 millones de tramos. Si se cuentan, sale qué CP existen y a qué municipio pertenece cada uno, y en qué proporción cuando un CP está repartido entre varios.
-
-## Ficheros (`datos/`)
-
-**`codigos_postales.csv`**: una fila por CP.
-
-| columna | |
-|---|---|
-| `cp` | código postal (texto, 5 dígitos) |
-| `cod_provincia`, `provincia` | por el prefijo del CP |
+| `cp` | el código postal, como texto (con el cero delante) |
+| `cod_provincia`, `provincia` | la provincia según el prefijo |
 | `cod_ine_principal`, `municipio_principal` | el municipio con más calles en ese CP |
 | `n_municipios` | en cuántos municipios hay calles con ese CP |
-| `lat`, `lng` | centroide del área estimada del CP (ETRS89 ≈ WGS84); vacío si no hay área |
-| `area_km2` | superficie del área estimada |
+| `lat`, `lng` | el centro del área estimada del CP; vacío si no hay área |
+| `area_km2` | lo que mide esa área |
 
-**`codigos_postales_municipios.csv`**: una fila por par CP-municipio (la relación de muchos a muchos).
+`codigos_postales_municipios.csv` tiene una fila por cada pareja de CP y municipio, que es como de verdad funciona esto (un CP puede ser de varios pueblos y un pueblo tiene varios CP):
 
-| columna | |
+| columna | qué es |
 |---|---|
 | `cp`, `cod_ine`, `municipio`, `cod_provincia`, `provincia` | |
-| `tramos` | tramos de calle de ese municipio con ese CP |
-| `pct_tramos` | su porcentaje dentro del CP |
+| `tramos` | cuántos tramos de calle de ese municipio llevan ese CP |
+| `pct_tramos` | qué porcentaje del CP es eso |
 | `principal` | 1 si es el municipio con más tramos |
 
-**`municipios.csv`**: una fila por municipio, con sus CP (`cps`, separados por espacios).
+`municipios.csv` va al revés: una fila por municipio con todos sus códigos postales en la columna `cps`, separados por espacios.
 
-**`fuentes.json`**: qué ficheros se usaron, la fecha de referencia, el resumen y los CP que solo aparecen en las áreas estimadas.
+`fuentes.json` guarda qué ficheros se usaron, la fecha del callejero y los CP que aparecen en una fuente y no en la otra.
 
-## De dónde sale cada cosa
+## De dónde sale
 
-1. **CP → municipio**: [Callejero del Censo Electoral](https://www.ine.es/dyngs/DAB/es/index.htm?cid=1390), INE. Del fichero de tramos (`TRAM`) se leen la provincia y el municipio (columnas 1-5) y el CP (columnas 43-47). Se publica en enero y en julio.
-2. **Nombres de municipio**: [Relación de municipios y sus códigos por provincias](https://www.ine.es/daco/daco42/codmun/), INE (`diccionarioAA.xlsx`). El artículo se pone delante («Guarda, A» → «A Guarda»).
-3. **Coordenadas**: [«Códigos postales de España»](https://doi.org/10.5281/zenodo.23698418), de Diego Hernangómez (Zenodo, CC BY 4.0). Estima el área de cada CP a partir de las direcciones abiertas de **CartoCiudad** (IGN/CNIG) y los límites municipales. Se toma el centroide por área de cada polígono y se pasa de EPSG:25830 a lat/lng.
+El código postal de cada calle viene del [Callejero del Censo Electoral](https://www.ine.es/dyngs/DAB/es/index.htm?cid=1390) del INE. Del fichero de tramos (`TRAM`) leo el municipio (columnas 1 a 5) y el CP (columnas 43 a 47). El INE lo publica en enero y en julio.
 
-Son dos fuentes independientes, una del censo y otra de CartoCiudad, y coinciden en 10.711 CP. Las diferencias están en `fuentes.json`.
+Los nombres de los municipios salen de la [relación de municipios del INE](https://www.ine.es/daco/daco42/codmun/) (`diccionarioAA.xlsx`). El INE escribe el artículo detrás («Guarda, A») y yo lo pongo delante («A Guarda»).
 
-## Cómo se limpia
+Las coordenadas son del conjunto [«Códigos postales de España»](https://doi.org/10.5281/zenodo.23698418) de Diego Hernangómez (Zenodo, CC BY 4.0), que estima el área de cada código postal a partir de las direcciones abiertas de CartoCiudad y los límites municipales. Yo calculo el centro de cada área y lo paso de EPSG:25830 a latitud y longitud.
 
-El callejero tiene erratas sueltas: un tramo con el CP de otro sitio. Se quitan con dos reglas:
+Lo bueno es que son dos fuentes que no tienen nada que ver (el censo por un lado, CartoCiudad por otro) y coinciden en 10.711 códigos postales. Las diferencias están apuntadas en `fuentes.json`.
 
-- **Apariciones sueltas**: un municipio con 2 tramos o menos que además pesan menos del 5 % del CP. Ejemplo: un tramo de Puerto del Rosario dentro del 35500, que es Arrecife.
-- **Erratas de provincia**: un municipio de otra provincia distinta a la del prefijo del CP, con 3 tramos o menos. Ejemplos: «15654 Tremp» y «56662», un prefijo que ni existe.
-  - Se conservan los pueblos de frontera que de verdad usan el CP de la provincia vecina (el Condado de Treviño con 01xxx, Petilla de Aragón, La Molsosa).
-  - También se conserva un municipio cuyo único CP es de la provincia vecina: Tresviso, en Cantabria, con 33554.
+## Las erratas del callejero
 
-Los umbrales están arriba del todo en `generar.mjs`.
+El callejero tiene algún tramo suelto con el CP de otro sitio, así que quito dos cosas:
 
-## Limitaciones (léelas)
+1. Un municipio que aparece en un CP con 2 tramos o menos y menos del 5 % del total. Por ejemplo, hay un tramo de Puerto del Rosario metido en el 35500, que es Arrecife.
+2. Un municipio de otra provincia con 3 tramos o menos. «15654 Tremp» es una errata (Tremp está en Lleida y el 15 es A Coruña), y el «56662» directamente no existe.
 
-- **No es la base de Correos.** Faltan los CP sin calles: apartados de correos, grandes destinatarios, organismos (por ejemplo 12070 o 28070). Un CP que no está aquí casi seguro que no es de una dirección postal normal.
-- **Un CP puede ser de varios municipios** (1.864 lo son). El «principal» es el de más calles, no el de más vecinos. Si necesitas el municipio exacto de una dirección, usa la dirección, no solo el CP.
-- **Las coordenadas son un centroide de un área estimada**, no la oficina de correos ni un punto oficial. Sirven para calcular distancias y pintar mapas a escala de barrio o pueblo. En CP muy grandes o con forma de U, el centroide puede caer fuera del área.
-- La parte de coordenadas depende de la versión publicada en Zenodo, que no se actualiza al mismo ritmo que el callejero.
+Ojo con la segunda, porque hay pueblos de frontera que usan de verdad el código postal de la provincia de al lado: el Condado de Treviño lleva códigos de Álava, y Petilla de Aragón o La Molsosa también cruzan. Esos se quedan. Y Tresviso, en Cantabria, solo tiene el 33554, que es asturiano, porque se llega por Asturias; ese también se queda.
 
-## Regenerar
+Si quieres otros umbrales, están arriba del todo en `generar.mjs`.
+
+## Lo que no es
+
+No es la base de datos de Correos. Faltan los códigos sin calles: apartados, grandes empresas, organismos (el 28070, por ejemplo). Si buscas un CP de una dirección normal y no está aquí, lo más probable es que esté mal escrito.
+
+Un código postal puede ser de varios municipios. El «principal» es el que tiene más calles, que no siempre es el que tiene más gente. Si necesitas el municipio exacto de una dirección, tira de la dirección y no solo del CP.
+
+Las coordenadas son el centro de un área estimada, no la oficina de correos ni nada oficial. Valen para calcular distancias o pintar un mapa a escala de barrio o de pueblo. En códigos muy grandes o con formas raras, el centro puede caer fuera del área.
+
+Y la parte de coordenadas va al ritmo de Zenodo, no del INE.
+
+## Regenerarlo
+
+Necesitas Node 22.5 o más (uso `node:sqlite` para leer el GeoPackage).
 
 ```bash
 npm install
-node generar.mjs          # baja el callejero más reciente, el diccionario y las áreas a .cache/ y escribe datos/
+node generar.mjs
 ```
 
-Pide Node 22.5 o posterior (usa `node:sqlite` para leer el GeoPackage). Con los ficheros ya bajados:
+Se baja el último callejero, el diccionario de municipios y las áreas a `.cache/` y reescribe `datos/`. Si ya tienes los ficheros:
 
 ```bash
 node generar.mjs --callejero caj_esp_012026.zip --diccionario diccionario26.xlsx --gpkg codigos_postales_simplificado.gpkg
 ```
 
-## ¿Lo usas? Cuéntanoslo
+## Si lo usas, cuéntamelo
 
-Es libre: úsalo para lo que quieras, también comercialmente, citando las fuentes. Solo te pedimos, como favor y no como condición, que **nos cuentes para qué lo usas**: abre una [discusión](../../discussions) o un *issue*. Nos ayuda a saber si merece la pena mantenerlo, y los errores que encuentres (un CP mal asignado, un pueblo que falta) mejoran los datos para todos.
+Úsalo para lo que quieras, también para un negocio. Solo te pido una cosa, y es un favor, no una condición: cuéntame qué has hecho con él. Abre una [discusión](../../discussions) o un issue. Me hace ilusión saber qué se construye encima, y si encuentras un CP mal asignado o un pueblo que falta, lo arreglo para todos.
 
-## Licencia y atribución
+## Licencia
 
-- **Código** (`generar.mjs`): MIT.
-- **Datos** (`datos/`): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Si los usas, cita las fuentes:
-  - *Fuente: INE, Callejero del Censo Electoral y Relación de municipios y sus códigos por provincias.*
-  - *Coordenadas: Hernangómez, D. (2026). Códigos postales de España (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.23698418, a partir de CartoCiudad (IGN/CNIG).*
+El código (`generar.mjs`) es MIT. Los datos (`datos/`) son [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es), así que si los usas cita de dónde salen:
 
-Este conjunto de datos no es oficial y no lo respaldan ni el INE, ni el IGN, ni Correos.
+- INE, Callejero del Censo Electoral y Relación de municipios y sus códigos por provincias.
+- Hernangómez, D. (2026). Códigos postales de España (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.23698418, a partir de CartoCiudad (IGN/CNIG).
+
+No es un conjunto oficial. Ni el INE, ni el IGN, ni Correos tienen nada que ver con él.
 
 ---
 
-Hecho por [**Gonzalo Muñoz Fernández**](https://itwasgonz.com) · [X: @itwasgonz](https://x.com/itwasgonz)
+[Gonzalo Muñoz Fernández](https://itwasgonz.com) · [@itwasgonz](https://x.com/itwasgonz)
